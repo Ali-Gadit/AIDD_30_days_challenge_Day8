@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(Get-Content:*)",
+      "Bash(Out-String:*)",
+      "Bash(Select-String:*)",
+      "Bash(Where-Object:*)",
+      "Bash(ForEach-Object { Add-Content .gitignore '__pycache__/' })",
+      "Bash(ForEach-Object { Add-Content .gitignore 'venv/' })"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
